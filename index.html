@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Great Fashion & Beauty</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#faf7f4;color:#333;line-height:1.6}
+
+/* HEADER */
+header{
+position:fixed;width:100%;top:0;left:0;background:white;
+display:flex;justify-content:space-between;align-items:center;
+padding:15px 8%;box-shadow:0 2px 10px rgba(0,0,0,0.05);z-index:1000
+}
+header h1{font-family:'Playfair Display',serif;font-size:26px;color:#b08968}
+nav a{margin-left:25px;text-decoration:none;color:#333;font-weight:500}
+nav a:hover{color:#b08968}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('pi4.avif') center/cover no-repeat;
+display:flex;align-items:center;justify-content:center;text-align:center;
+color:white;position:relative
+}
+.hero::before{
+content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+background:rgba(0,0,0,0.45)
+}
+.hero-content{position:relative;max-width:700px}
+.hero h2{font-size:60px;font-family:'Playfair Display',serif;margin-bottom:15px}
+.hero p{font-size:18px;margin-bottom:20px}
+.hero button{
+padding:14px 28px;border:none;background:#b08968;color:white;
+border-radius:30px;font-size:16px;cursor:pointer
+}
+
+/* SECTIONS */
+section{padding:90px 8%}
+.section-title{
+text-align:center;font-family:'Playfair Display',serif;
+font-size:40px;color:#b08968;margin-bottom:50px
+}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.card{
+background:white;border-radius:16px;overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.06);transition:0.3s
+}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%;height:260px;object-fit:cover}
+.card-content{padding:20px}
+.card-content h3{font-family:'Playfair Display',serif;margin-bottom:10px}
+
+/* ABOUT */
+.about{
+background:#f1e6dc;border-radius:20px;padding:50px;text-align:center
+}
+.about p{max-width:700px;margin:auto}
+
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.gallery img{width:100%;border-radius:12px}
+
+/* NEWSLETTER */
+.newsletter{
+text-align:center;background:white;padding:50px;border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.05)
+}
+.newsletter input{
+padding:14px;width:260px;border-radius:8px;border:1px solid #ddd;margin-right:10px
+}
+.newsletter button{
+padding:14px 24px;border:none;background:#b08968;color:white;border-radius:8px
+}
+
+/* FOOTER */
+footer{
+background:#e8d8c3;text-align:center;padding:30px;margin-top:40px
+}
+.socials a{margin:0 10px;text-decoration:none;color:#333;font-weight:500}
+
+/* MOBILE */
+@media(max-width:768px){
+.hero h2{font-size:38px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>TheGreatFashionBeauty</h1>
+<nav>
+<a href="#beauty">Beauty</a>
+<a href="#fashion">Fashion</a>
+<a href="#about">About</a>
+<a href="#newsletter">Subscribe</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h2>Luxury Style Inspiration</h2>
+<p>Your destination for elegant fashion trends and beauty inspiration</p>
+<button>Explore Now</button>
+</div>
+</section>
+
+<section id="beauty">
+<h2 class="section-title">Beauty Favorites</h2>
+<div class="grid">
+<div class="card"><img src="pi.jpg"><div class="card-content"><h3>Luxury Makeup</h3><p>Glow with premium essentials.</p></div></div>
+<div class="card"><img src="pi3.png"><div class="card-content"><h3>Trending Picks</h3><p>Must-have beauty products.</p></div></div>
+<div class="card"><img src="pi2.jpg"><div class="card-content"><h3>Seasonal Skincare</h3><p>Radiant skin all year.</p></div></div>
+</div>
+</section>
+
+<section id="fashion">
+<h2 class="section-title">Fashion Inspiration</h2>
+<div class="grid">
+<div class="card"><img src="pi6.jpg"><div class="card-content"><h3>Street Style</h3><p>Effortless everyday looks.</p></div></div>
+<div class="card"><img src="pi4.avif"><div class="card-content"><h3>Wardrobe Staples</h3><p>Timeless essentials.</p></div></div>
+<div class="card"><img src="pi.jpg"><div class="card-content"><h3>Chic Outfits</h3><p>Modern elegance.</p></div></div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+<div class="about">
+<p>The Great Fashion & Beauty is a luxury style blog created to inspire confidence through fashion and beauty. Discover trends, tips, and curated looks designed for modern elegance.</p>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Style Gallery</h2>
+<div class="gallery">
+<img src="pi.jpg">
+<img src="pi2.jpg">
+<img src="pi3.png">
+<img src="pi6.jpg">
+</div>
+</section>
+
+<section id="newsletter">
+<h2 class="section-title">Join Our Style Club</h2>
+<div class="newsletter">
+<p>Get weekly inspiration ✨</p><br>
+<input type="email" placeholder="Enter your email">
+<button>Subscribe</button>
+</div>
+</section>
+
+<footer>
+<p>© 2026 The Great Fashion & Beauty</p>
+<div class="socials">
+<a href="#">Instagram</a>
+<a href="#">Pinterest</a>
+<a href="#">TikTok</a>
+</div>
+</footer>
+
+</body>
+</html>
